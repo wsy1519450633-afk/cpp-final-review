@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+ <defs>
+  <linearGradient id="cover" x1=".12" y1="0" x2=".79" y2="1">
+   <stop stop-color="#9989ff"/>
+   <stop offset=".39" stop-color="#745bee"/>
+   <stop offset="1" stop-color="#5337ce"/>
+  </linearGradient>
+  <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+   <stop stop-color="#4833ae"/>
+   <stop offset=".18" stop-color="#7861ed"/>
+   <stop offset=".56" stop-color="#a497ff"/>
+   <stop offset="1" stop-color="#836df9"/>
+  </linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+   <stop stop-color="#bdb2f0"/>
+   <stop offset=".34" stop-color="#fefeff"/>
+   <stop offset="1" stop-color="#e8e6ff"/>
+  </linearGradient>
+  <linearGradient id="tab" x1="0" y1="0" x2="0" y2="1">
+   <stop stop-color="#ffb426"/>
+   <stop offset=".32" stop-color="#ffe57b"/>
+   <stop offset="1" stop-color="#ffbc39"/>
+  </linearGradient>
+  <g id="letters" fill="none" stroke-linecap="round">
+   <path d="M116 77 C94 54 63 68 63 104 C63 139 94 155 116 132" stroke="white" stroke-width="20"/>
+   <path d="M139 104H168 M153.5 89.5V118.5 M190 104H219 M204.5 89.5V118.5" stroke="#ffe27d" stroke-width="13.2"/>
+  </g>
+ </defs>
+ <path d="M18 63 Q18 31 52 31 H219 Q235 31 235 48 V212 Q235 231 216 231 H52 Q18 231 18 201Z" fill="#382289" stroke="#372084" stroke-width="4"/>
+ <path d="M54 164 H220 V221 H53 Q25 221 25 197 Q25 164 54 164Z" fill="url(#paper)"/>
+ <path d="M51 202 H218 M64 212 H218" stroke="#bab4e7" stroke-width="3" fill="none" class="fine"/>
+ <path d="M18 201 V43 Q18 12 50 12 H217 Q237 12 237 34 V171 Q237 189 219 189 H49 Q26 189 18 201Z" fill="url(#cover)" stroke="#4930b4" stroke-width="4"/>
+ <path d="M20 193V44Q20 14 50 14H46V187Q31 187 20 193Z" fill="url(#spine)"/>
+ <path d="M47 17V184" fill="none" stroke="#4e39b6" stroke-width="4" opacity=".74" class="fine"/>
+ <path d="M26 42 Q27 19 51 19 H214 Q230 19 230 34" stroke="#dcd6ff" stroke-opacity=".65" stroke-width="4" stroke-linecap="round" fill="none" class="fine"/>
+ <path d="M56 182H217Q229 182 229 170" stroke="#3828b8" stroke-width="3" stroke-opacity=".42" stroke-linecap="round" fill="none" class="fine"/>
+ <path d="M151 198 H192 V246 L171.5 233 L151 246Z" stroke="#945610" stroke-width="3.5" stroke-linejoin="round" fill="url(#tab)"/>
+ <path d="M153 201H190" stroke="#ffedb3" stroke-width="3" class="fine"/>
+ <use href="#letters" transform="translate(0 5)" opacity=".24" style="filter:brightness(.25)" class="fine"/>
+ <use href="#letters"/>
+</svg>
